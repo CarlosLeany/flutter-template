@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_template/app/theme/app_colors.dart';
+import 'package:flutter_template/core/theme/app_colors.dart';
 
 class AppTheme {
   // Estilo comum para evitar repetição (Bordas)
